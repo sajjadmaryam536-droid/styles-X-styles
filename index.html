@@ -1,0 +1,1038 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STYLE X STORE | Premium Fashion & Shoes</title>
+
+<meta name="description" content="Shop premium fashion, clothing and shoes for men, women, boys and girls at STYLE X STORE.">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<style>
+:root {
+    --gold: #d6ad60;
+    --black: #090909;
+    --dark: #151515;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: var(--gold);
+    color: #111;
+    text-align: center;
+    padding: 9px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* HEADER */
+
+header {
+    background: #111;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.search-box {
+    display: flex;
+    width: 35%;
+    background: #222;
+    border: 1px solid #333;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 12px 18px;
+    width: 100%;
+}
+
+.search-box button {
+    background: var(--gold);
+    border: none;
+    padding: 0 17px;
+    font-size: 17px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-actions a {
+    font-size: 14px;
+}
+
+.header-actions a:hover {
+    color: var(--gold);
+}
+
+.cart-count {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 14px 10px;
+    border-top: 1px solid #242424;
+    overflow-x: auto;
+}
+
+nav a {
+    font-size: 13px;
+    white-space: nowrap;
+    color: #ddd;
+    transition: .2s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.94), rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800") center/cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content .small-title {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 70px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #111;
+    padding: 14px 28px;
+    border: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 65px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* CATEGORIES */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    background: #222;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,.9));
+}
+
+.category-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.category-info span {
+    color: var(--gold);
+    font-size: 12px;
+}
+
+/* FEATURED PRODUCTS */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: #151515;
+    border: 1px solid #292929;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.product-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.product-image {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    background: #222;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--gold);
+    color: #111;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: var(--gold);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 11px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 12px;
+    transition: .2s;
+}
+
+.product-btn:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+/* PROMO BANNER */
+
+.promo {
+    margin: 10px 5%;
+    padding: 65px 30px;
+    text-align: center;
+    background: linear-gradient(120deg, #292014, #111);
+    border: 1px solid #4a3920;
+}
+
+.promo h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.promo h2 span {
+    color: var(--gold);
+}
+
+.promo p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+/* BENEFITS */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.benefit {
+    background: #151515;
+    padding: 25px 12px;
+    border: 1px solid #292929;
+}
+
+.benefit .symbol {
+    font-size: 28px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.benefit h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.benefit p {
+    color: var(--gray);
+    font-size: 11px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111;
+    border-top: 1px solid #333;
+    padding: 50px 5% 20px;
+    margin-top: 50px;
+}
+
+.footer-grid {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-col h3 {
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.footer-col p,
+.footer-col a {
+    display: block;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+.footer-col a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid #292929;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 40px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+    .category-grid,
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        width: 30%;
+    }
+}
+
+@media(max-width: 600px) {
+    .header-main {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 13px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .search-box {
+        order: 3;
+        width: 100%;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .header-actions a {
+        font-size: 12px;
+    }
+
+    nav {
+        justify-content: flex-start;
+        gap: 22px;
+        padding: 13px 15px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 45px 22px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .section {
+        padding: 45px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .category-card {
+        height: 190px;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .price {
+        font-size: 15px;
+    }
+
+    .promo h2 {
+        font-size: 25px;
+    }
+
+    .footer-grid {
+        gap: 25px;
+    }
+}
+
+.smart-filter {
+    background: #1c1c1c;
+    color: #d6ad60;
+    border: 1px solid #d6ad60;
+    border-radius: 25px;
+    padding: 12px 14px;
+    outline: none;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    max-width: 155px;
+}
+
+.smart-filter option {
+    background: #151515;
+    color: white;
+}
+
+.smart-filter:focus {
+    box-shadow: 0 0 10px rgba(214,173,96,.3);
+}
+
+@media(max-width:600px) {
+    .smart-filter {
+        max-width: 100%;
+        width: 100%;
+        order: 4;
+    }
+}
+
+const smartFilter = document.getElementById("smartFilter");
+const productsGrid = document.querySelector(".products-grid");
+
+smartFilter.addEventListener("change", function () {
+    const products = Array.from(
+        productsGrid.querySelectorAll(".product-card")
+    );
+
+    const type = this.value;
+
+    products.sort((a, b) => {
+        const priceA = Number(a.dataset.price || 0);
+        const priceB = Number(b.dataset.price || 0);
+
+        const salesA = Number(a.dataset.sales || 0);
+        const salesB = Number(b.dataset.sales || 0);
+
+        const ratingA = Number(a.dataset.rating || 0);
+        const ratingB = Number(b.dataset.rating || 0);
+
+        const discountA = Number(a.dataset.discount || 0);
+        const discountB = Number(b.dataset.discount || 0);
+
+        if (type === "low") return priceA - priceB;
+        if (type === "high") return priceB - priceA;
+        if (type === "bestseller" || type === "wanted")
+            return salesB - salesA;
+        if (type === "discount") return discountB - discountA;
+        if (type === "rating") return ratingB - ratingA;
+        if (type === "premium")
+            return Number(b.dataset.premium === "true") -
+                   Number(a.dataset.premium === "true");
+        if (type === "trending")
+            return Number(b.dataset.trending === "true") -
+                   Number(a.dataset.trending === "true");
+        if (type === "new")
+            return (b.dataset.date || "").localeCompare(a.dataset.date || "");
+
+        return 0;
+    });
+
+    products.forEach(product => {
+        const price = Number(product.dataset.price || 0);
+
+        let show = true;
+
+        if (type === "under500") show = price < 500;
+        if (type === "under1000") show = price < 1000;
+        if (type === "under2000") show = price < 2000;
+
+        product.style.display = show ? "" : "none";
+        productsGrid.appendChild(product);
+    });
+
+    if (type === "default") {
+        products.forEach(product => {
+            product.style.display = "";
+        });
+    }
+});
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP ANNOUNCEMENT -->
+
+<div class="topbar">
+    FREE DELIVERY ON SELECTED ORDERS | NEW COLLECTION AVAILABLE
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+
+    <div class="header-main">
+
+        <a href="index.html" class="logo">
+            STYLE <span>X</span> STORE
+        </a>
+
+        <form class="search-box" id="searchForm">
+		
+		
+<select id="smartFilter" class="smart-filter">
+    <option value="default">✦ Shop By</option>
+    <option value="low">Lowest Price</option>
+    <option value="high">Highest Price</option>
+    <option value="under500">Under Rs. 500</option>
+    <option value="under1000">Under Rs. 1,000</option>
+    <option value="under2000">Under Rs. 2,000</option>
+    <option value="premium">Premium Collection</option>
+    <option value="bestseller">Best Sellers</option>
+    <option value="wanted">Most Wanted</option>
+    <option value="discount">Biggest Discounts</option>
+    <option value="new">New Arrivals</option>
+    <option value="rating">Top Rated</option>
+    <option value="trending">Trending Now</option>
+</select>
+
+            <input type="search" id="searchInput"
+            placeholder="Search products...">
+            <button type="submit">⌕</button>
+        </form>
+
+        <div class="header-actions">
+            <a href="login.html">Login</a>
+            <a href="wishlist.html">♡</a>
+            <a href="cart.html">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </a>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="men.html">MEN</a>
+        <a href="women.html">WOMEN</a>
+        <a href="boys.html">BOYS</a>
+        <a href="girls.html">GIRLS</a>
+        <a href="men-shoes.html">MEN SHOES</a>
+        <a href="women-shoes.html">WOMEN SHOES</a>
+        <a href="#new-arrivals">NEW ARRIVALS</a>
+    </nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            PREMIUM FASHION COLLECTION
+        </div>
+
+        <h1>
+            STYLE THAT <span>DEFINES</span> YOU
+        </h1>
+
+        <p>
+            Discover the latest fashion, premium clothing
+            and stylish footwear for everyone.
+            Upgrade your style with STYLE X STORE.
+        </p>
+
+        <a href="#categories" class="gold-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="section" id="categories">
+
+    <div class="section-heading">
+        <h2>SHOP BY <span>CATEGORY</span></h2>
+        <p>Find your perfect style</p>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="men.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=700"
+            alt="Men Collection">
+            <div class="category-info">
+                <h3>Men's Fashion</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+        <a href="women.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+            alt="Women Collection">
+            <div class="category-info">
+                <h3>Women's Fashion</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+        <a href="boys.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=700"
+            alt="Boys Collection">
+            <div class="category-info">
+                <h3>Boys Collection</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+        <a href="girls.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=700"
+            alt="Girls Collection">
+            <div class="category-info">
+                <h3>Girls Collection</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+        <a href="men-shoes.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"
+            alt="Men Shoes">
+            <div class="category-info">
+                <h3>Men's Shoes</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+        <a href="women-shoes.html" class="category-card">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=700"
+            alt="Women Shoes">
+            <div class="category-info">
+                <h3>Women's Shoes</h3>
+                <span>EXPLORE COLLECTION →</span>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- NEW ARRIVALS -->
+
+<section class="section" id="new-arrivals">
+
+    <div class="section-heading">
+        <h2>NEW <span>ARRIVALS</span></h2>
+        <p>Discover our latest collection</p>
+    </div>
+
+    <div class="products-grid">
+
+        <article class="product-card">
+            <a href="product.html?id=product-001">
+                <div class="product-image">
+                    <span class="product-tag">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700"
+                    alt="Classic T Shirt">
+                </div>
+            </a>
+            <div class="product-info">
+                <h3>Classic Premium T-Shirt</h3>
+                <p>Men's Clothing</p>
+                <div class="price">Rs. 1,499</div>
+                <a class="product-btn"
+                href="product.html?id=product-001">VIEW PRODUCT</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <a href="product.html?id=product-002">
+                <div class="product-image">
+                    <span class="product-tag">TRENDING</span>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"
+                    alt="Red Sneakers">
+                </div>
+            </a>
+            <div class="product-info">
+                <h3>Premium Sport Sneakers</h3>
+                <p>Men's Shoes</p>
+                <div class="price">Rs. 3,999</div>
+                <a class="product-btn"
+                href="product.html?id=product-002">VIEW PRODUCT</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <a href="product.html?id=product-003">
+                <div class="product-image">
+                    <span class="product-tag">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700"
+                    alt="Women's Dress">
+                </div>
+            </a>
+            <div class="product-info">
+                <h3>Elegant Fashion Dress</h3>
+                <p>Women's Clothing</p>
+                <div class="price">Rs. 2,799</div>
+                <a class="product-btn"
+                href="product.html?id=product-003">VIEW PRODUCT</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <a href="product.html?id=product-004">
+                <div class="product-image">
+                    <span class="product-tag">POPULAR</span>
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=700"
+                    alt="Women's Shoes">
+                </div>
+            </a>
+            <div class="product-info">
+                <h3>Elegant Women's Shoes</h3>
+                <p>Women's Footwear</p>
+                <div class="price">Rs. 3,299</div>
+                <a class="product-btn"
+                href="product.html?id=product-004">VIEW PRODUCT</a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- PROMOTION -->
+
+<section class="promo">
+
+    <h2>UPGRADE YOUR <span>STYLE</span></h2>
+
+    <p>
+        Discover premium collections at amazing prices.
+        Your next favourite look is waiting.
+    </p>
+
+    <a href="#categories" class="gold-btn">
+        SHOP NOW
+    </a>
+
+</section>
+
+<!-- WHY SHOP WITH US -->
+
+<section class="section">
+
+    <div class="section-heading">
+        <h2>WHY SHOP <span>WITH US?</span></h2>
+        <p>A better shopping experience</p>
+    </div>
+
+    <div class="benefits">
+
+        <div class="benefit">
+            <div class="symbol">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>Convenient delivery to your doorstep</p>
+        </div>
+
+        <div class="benefit">
+            <div class="symbol">🔒</div>
+            <h3>Secure Shopping</h3>
+            <p>Protected customer accounts</p>
+        </div>
+
+        <div class="benefit">
+            <div class="symbol">💳</div>
+            <h3>Easy Payments</h3>
+            <p>Cash on Delivery and online payment</p>
+        </div>
+
+        <div class="benefit">
+            <div class="symbol">⭐</div>
+            <h3>Quality Products</h3>
+            <p>Fashion for every occasion</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-col">
+            <h3>STYLE X STORE</h3>
+            <p>
+                Your destination for premium fashion,
+                clothing and footwear.
+                Find your style with us.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h3>SHOP</h3>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="boys.html">Boys</a>
+            <a href="girls.html">Girls</a>
+            <a href="men-shoes.html">Men Shoes</a>
+            <a href="women-shoes.html">Women Shoes</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>MY ACCOUNT</h3>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="profile.html">My Profile</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>HELP</h3>
+            <a href="#">Contact Us</a>
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Return Policy</a>
+            <a href="#">Terms & Conditions</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 STYLE X STORE. All Rights Reserved.
+    </div>
+
+</footer>
+
+<!-- BASIC HOMEPAGE JAVASCRIPT -->
+
+<script>
+
+// Search
+document.getElementById("searchForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const query = document.getElementById("searchInput").value.trim();
+
+    if (query) {
+        window.location.href = "search.html?q=" + encodeURIComponent(query);
+    }
+});
+
+// Cart count placeholder
+// Real cart functionality will be connected in js/cart.js
+
+document.getElementById("cartCount").textContent =
+    localStorage.getItem("styleCartCount") || "0";
+
+</script>
+
+</body>
+</html>
